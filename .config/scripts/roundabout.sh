@@ -7,10 +7,10 @@ if [ $# -eq 0 ]; then
         usage
         exit
 elif [ $# -eq 1 ]; then
-        if [ $1 = "Firefox" ]; then
+        if [ $1 = "B" ]; then
                 app=Firefox
                 wsp=B
-        elif [ $1 = "Spotify" ]; then
+        elif [ $1 = "M" ]; then
                 app=Spotify
                 wsp=M
         else
