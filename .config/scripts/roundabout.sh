@@ -36,7 +36,7 @@ if [[ ! $wsps =~ $wsp ]]; then
 fi
 
 if [ -d "/Applications/$app.app" ] || [ -d "/System/Applications/$app.app" ]; then
-        aerospace workspace $wsp; open -a $app
+        aerospace workspace $wsp; open -a "$app"
 else
         echo "$app is not a valid app."
         usage
