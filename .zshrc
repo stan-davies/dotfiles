@@ -36,15 +36,27 @@ alias ctl='clear;tree -l'
 alias cta='clear;tree -l -a'
 # Enter with tree
 alias et() {
-        cd $1; clear; tree
+        if [ $# -eq 0 ]; then
+                echo "No destination given."
+        else
+                cd $1; clear; tree
+        fi
 }
 # Enter with flat tree
 alias etl() {
-        cd $1; clear; tree -l
+        if [ $# -eq 0 ]; then
+                echo "No destination given."
+        else
+                cd $1; clear; tree -l
+        fi
 }
 # Enter with flat, all tree
 alias eta() {
-        cd $1; clear; tree -l -a
+        if [ $# -eq 0 ]; then
+                echo "No destination given."
+        else
+                cd $1; clear; tree -l -a
+        fi
 }
 
 alias opp() {
