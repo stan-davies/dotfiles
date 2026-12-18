@@ -13,6 +13,9 @@ elif [ $# -eq 1 ]; then
         elif [ $1 = "M" ]; then
                 app=Spotify
                 wsp=M
+        elif [ $1 = "D" ]; then
+                app=Dictionary
+                wsp=G
         else
                 echo "Error: Insufficient arguments given."
                 usage
@@ -42,4 +45,3 @@ else
         usage
         exit
 fi
-
